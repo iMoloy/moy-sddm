@@ -1,0 +1,3 @@
+# Repository: https://github.com/iMoloy/moy-sddm
+singleton Config components/Config.qml
+singleton Languages components/Languages.qml
