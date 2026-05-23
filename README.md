@@ -96,6 +96,12 @@ GreeterEnvironment=QML2_IMPORT_PATH=/usr/share/sddm/themes/moy-sddm/components/,
 Current=moy-sddm
 ```
 
+## 👀 Preview
+
+| Lock Screen                                  | Login Screen                               |
+| -------------------------------------------- | ------------------------------------------ |
+| ![SAMURAI Preview](./previews/preview-1.png) | ![SAMURAI Login](./previews/preview-2.png) |
+
 ## Customization Notes
 
 - Put new images or videos in `backgrounds/`
