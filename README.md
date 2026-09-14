@@ -88,7 +88,9 @@ Current=moy-sddm
 
 ## 👀 Preview
 
-<video src="./previews/preview.mp4" controls="controls" muted="muted" autoplay="autoplay" width="100%"></video>
+<div align="center">
+  <video src="https://raw.githubusercontent.com/iMoloy/moy-sddm/main/previews/preview.mp4" autoplay="autoplay" loop="loop" muted="muted" playsinline="playsinline" width="100%"></video>
+</div>
 
 ## Customization Notes
 
