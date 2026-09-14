@@ -11,8 +11,3 @@ MainScript=Main.qml
 QtVersion=6
 
 ConfigFile=configs/default.conf
-# ConfigFile=configs/default.conf
-# ConfigFile=configs/cowboy.conf
-# ConfigFile=configs/solo-leveling.conf
-# ConfigFile=configs/zenitsu.conf
-# ConfigFile=configs/samurai.conf

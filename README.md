@@ -22,20 +22,10 @@ The active preset is selected in `metadata.desktop`:
 ConfigFile=configs/default.conf
 ```
 
-To use another preset, edit that line. For example:
+## Available Preset
 
-```ini
-ConfigFile=configs/solo-leveling.conf
-```
+- `default.conf` - Samurai (Red) preset corresponding to the preview video
 
-## Available Presets
-
-- `default.conf` - original Samurai/red preset
-- `cowboy.conf` - preset using `cowboy.jpg`
-- `zenitsu.conf` - preset using `zenitsu.mp4`
-- `solo-leveling.conf` - preset using `SoloLeveling.mp4`
-- `samurai.conf` - preset using `Samurai.mp4`
-- `hitmonky.conf` - image preset using `monkey.jpg`
 
 ## Dependencies On Arch
 
@@ -98,9 +88,7 @@ Current=moy-sddm
 
 ## 👀 Preview
 
-| Lock Screen                                  | Login Screen                               |
-| -------------------------------------------- | ------------------------------------------ |
-| ![SAMURAI Preview](./previews/preview-1.png) | ![SAMURAI Login](./previews/preview-2.png) |
+<video src="./previews/preview.mp4" controls="controls" muted="muted" autoplay="autoplay" width="100%"></video>
 
 ## Customization Notes
 

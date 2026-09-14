@@ -112,7 +112,7 @@ Item {
                 return ["avi", "mp4", "mov", "mkv", "m4v", "webm"].indexOf(ext) !== -1;
             }
             property bool displayColor: root.state === "lockState" && Config.lockScreenUseBackgroundColor || root.state === "loginState" && Config.loginScreenUseBackgroundColor
-            property string placeholder: Config.animatedBackgroundPlaceholder // Idea stolen from astronaut-theme. Not a fan of it, but works...
+            property string placeholder: Config.animatedBackgroundPlaceholder // Placeholder image while animated background loads
 
             anchors.fill: parent
             source: !isVideo ? "backgrounds/" + tsource : ""
@@ -145,9 +145,9 @@ Item {
             }
             onStatusChanged: {
                 if (status === Image.Error) {
-                    if (source !== "backgrounds/default.jpg" && source !== "") {
-                        source = "backgrounds/default.jpg";
-                    } else if (source === "backgrounds/default.jpg") {
+                    if (source !== "backgrounds/samurai.png" && source !== "") {
+                        source = "backgrounds/samurai.png";
+                    } else if (source === "backgrounds/samurai.png") {
                         // If even default fails, show color background
                         displayColor = true;
                     }
